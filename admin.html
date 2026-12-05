@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#090909" />
+    <title>Owner dashboard | The Hidden Note</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="theme.css" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <div class="admin-wrap">
+      <div id="loginBox" class="admin-card" style="max-width:420px;margin:8vh auto 0">
+        <p class="eyebrow">Owner only</p>
+        <h1 style="margin:0">Dashboard login</h1>
+        <p class="muted">Enter the admin password you set for the store server.</p>
+        <form id="adminLoginForm" class="admin-grid" style="grid-template-columns:1fr">
+          <label>Password<input id="adminPassword" type="password" autocomplete="current-password" required /></label>
+          <button class="btn btn-primary" type="submit">Log in</button>
+        </form>
+        <p class="checkout-status" id="adminLoginStatus" aria-live="polite"></p>
+        <a class="muted" href="index.html">Back to the store</a>
+      </div>
+      <div id="app" hidden>
+        <div class="admin-card">
+          <header>
+            <div><p class="eyebrow" style="margin:0">The Hidden Note</p><h1 style="margin:0">Owner dashboard</h1></div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <button class="btn btn-secondary" id="alertBtn" type="button">Enable order alerts</button>
+              <a class="btn btn-secondary" href="index.html">View store</a>
+              <button class="btn btn-secondary" id="logoutBtn" type="button">Log out</button>
+            </div>
+          </header>
+        </div>
+        <div class="admin-tabs" id="tabs"></div>
+        <div class="admin-panel" id="panel"></div>
+      </div>
+    </div>
+    <script src="config.js"></script>
+    <script src="admin.js"></script>
+  </body>
+</html>
