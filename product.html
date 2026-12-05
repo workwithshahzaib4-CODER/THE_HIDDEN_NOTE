@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="The Hidden Note Fragrance: long-lasting eau de parfum and wax solid perfume." />
+    <meta property="og:title" content="The Hidden Note Fragrance" />
+    <meta property="og:description" content="Long-lasting eau de parfum and wax solid perfume." />
+    <meta property="og:image" content="" />
+    <meta name="theme-color" content="#090909" />
+    <title>Fragrance | The Hidden Note</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="theme.css" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <script src="boot.js"></script>
+    <noscript><style>.reveal, [data-stagger] > * { opacity: 1 !important; transform: none !important; }</style></noscript>
+  </head>
+  <body>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+    <div class="page-shell">
+      <header class="nav-bar">
+        <div class="brand-wrap">
+          <a class="brand" href="index.html#home"><span>The Hidden Note</span></a>
+          <p class="brand-note">Fragrance</p>
+        </div>
+        <nav class="nav-links">
+          <a href="index.html#home">Home</a>
+          <a href="index.html#shop">Shop</a>
+          <a href="index.html#discover">Discover</a>
+          <a href="index.html#story">Story</a>
+          <a href="index.html#orders">My Orders</a>
+          <a href="index.html#contact">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="nav-button cart-toggle" id="cartButton" type="button">Cart <span id="cartCount">0</span></button>
+          <a class="nav-button" id="authLink" href="login.html">Login</a>
+          <a class="nav-button" href="checkout.html">Checkout</a>
+        </div>
+      </header>
+      <main>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / <a href="index.html#shop">Shop</a> / <span id="crumbName">Fragrance</span></nav>
+        <section class="pdp" id="productDetail"><div class="empty-state">Loading…</div></section>
+        <section class="review-section" id="productReviews" hidden>
+          <div class="section-head"><p class="eyebrow">Reviews</p><h2>What customers say about this fragrance.</h2></div>
+          <div class="review-grid" id="productReviewGrid" data-stagger></div>
+        </section>
+        <section class="collection-section" id="related" hidden>
+          <div class="section-head"><p class="eyebrow">You may also like</p><h2>More from The Hidden Note.</h2></div>
+          <div class="product-grid" id="relatedGrid" data-stagger></div>
+        </section>
+      </main>
+      <footer class="footer">
+        <div>
+          <p class="footer-brand">The Hidden Note Fragrance</p>
+          <p class="support-note">Customer support: +91 95795 88778</p>
+          <p id="socialLinks"></p>
+          <div class="footer-links">
+            <a href="shipping-returns.html">Shipping &amp; returns</a>
+            <a href="privacy.html">Privacy</a>
+            <a href="terms.html">Terms</a>
+          </div>
+        </div>
+        <div>
+          <p>Founded by Hasnain Dewani</p>
+          <p>Designed &amp; developed by Shahzaib Khan</p>
+          <p>© <span id="year"></span> The Hidden Note</p>
+        </div>
+      </footer>
+    </div>
+    <div class="cart-drawer" id="cartDrawer" aria-hidden="true">
+      <div class="cart-drawer-panel">
+        <div class="cart-drawer-header">
+          <h3>Your cart</h3>
+          <button class="cart-close" id="cartClose" type="button" aria-label="Close cart">×</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-summary">
+          <div class="cart-total-row"><span>Subtotal</span><strong id="cartSubtotal">₹0</strong></div>
+          <button class="btn btn-primary cart-checkout" id="cartCheckout" type="button">Go to checkout</button>
+        </div>
+      </div>
+    </div>
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

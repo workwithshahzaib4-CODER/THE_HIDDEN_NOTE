@@ -1,0 +1,1 @@
+# The store server needs no external Python packages (standard library only).
